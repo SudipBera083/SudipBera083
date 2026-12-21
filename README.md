@@ -18,16 +18,6 @@ Programmer Analyst at Cognizant · Kolkata, India
 
 ---
 
-## Start here
-
-| You are | In short | Jump to |
-|---|---|---|
-| **Recruiter** | Oracle Cloud HCM and Python AI engineer, Oracle certified | [Skills](#core-expertise) · [Certifications](#certifications) |
-| **Business stakeholder** | I help HR data stay accurate, traceable and reportable | [What I solve](#what-i-solve) |
-| **Senior developer** | Django, Celery and React systems with safety designed in | [Engineering decisions](#engineering-decisions) |
-
----
-
 ## What I solve
 
 | Challenge | What I bring |
@@ -38,8 +28,7 @@ Programmer Analyst at Cognizant · Kolkata, India
 | AI has to work inside real processes | Structured LLM outputs, orchestration, human review |
 | Ideas need to become products | Django, DRF, Celery, Redis, React and TypeScript |
 
-<details>
-<summary><b>Expertise map</b></summary>
+## Expertise map
 
 ```mermaid
 mindmap
@@ -61,8 +50,6 @@ mindmap
       React
       TypeScript
 ```
-
-</details>
 
 ## How I take a problem to production
 
@@ -88,14 +75,6 @@ flowchart LR
 - React and TypeScript frontend with backend and frontend tests
 
 [![CI](https://github.com/SudipBera083/hcm-intelligence/actions/workflows/ci.yml/badge.svg)](https://github.com/SudipBera083/hcm-intelligence/actions/workflows/ci.yml)
-
-**The business problem:** employee records drift between HR, payroll and benefits systems, so a terminated employee can still show as active. HCM Intelligence detects the mismatch, investigates the cause and produces audit-ready evidence.
-
-| Executive dashboard | Cross-system reconciliation |
-|---|---|
-| ![Executive dashboard](https://raw.githubusercontent.com/SudipBera083/hcm-intelligence/main/docs/screenshots/executive-dashboard.png) | ![Reconciliation results](https://raw.githubusercontent.com/SudipBera083/hcm-intelligence/main/docs/screenshots/reconciliation-results.png) |
-
-<sub>Screens show synthetic demo data.</sub>
 
 ```mermaid
 flowchart LR
@@ -158,17 +137,6 @@ sequenceDiagram
 
 ### 🔬 Pathology Management System
 A Django application covering patient and doctor records, lab tests, results, invoices and reports.
-
-## Engineering decisions
-
-| Risk | Design choice |
-|---|---|
-| Duplicate sync jobs | Database-enforced idempotency, returning `409 Conflict` |
-| Flaky integrations | Transient and permanent errors are classified separately |
-| Leaked credentials | Secrets redacted from errors, OAuth tokens encrypted |
-| AI service not configured | Deterministic evidence analyzer as fallback |
-| Accidental live actions | Live Oracle calls and YouTube publishing are off by default |
-| Tenant data exposure | Organisation-scoped access with JWT authentication |
 
 ## Core expertise
 
