@@ -28,15 +28,73 @@ Programmer Analyst at Cognizant · Kolkata, India
 | AI has to work inside real processes | Structured LLM outputs, orchestration, human review |
 | Ideas need to become products | Django, DRF, Celery, Redis, React and TypeScript |
 
+## Expertise map
+
+```mermaid
+mindmap
+  root((Sudip Bera))
+    Oracle Cloud HCM
+      Core HR
+      Payroll and Benefits
+      HDL and HCM Extracts
+      BI Publisher
+    AI Engineering
+      LLM integration
+      Structured outputs
+      Human review
+    Backend
+      Django and DRF
+      Celery and Redis
+      SQL and PL/SQL
+    Frontend
+      React
+      TypeScript
+```
+
+## How I take a problem to production
+
+```mermaid
+flowchart LR
+    A[Business process] --> B[Data model and API design]
+    B --> C[Build and integrate]
+    C --> D[Test and validate]
+    D --> E[Document and release]
+    E --> F[Monitor and troubleshoot]
+    F -. feedback .-> A
+```
+
 ## Flagship projects
 
 ### 🧬 [HCM Intelligence](https://github.com/SudipBera083/hcm-intelligence)
 **Where my Oracle HCM and AI engineering meet.**
 
 - Oracle Fusion HCM REST connector with a mock mode
-- Structured Gemini-powered investigation workflows
+- Data quality validation and cross-system reconciliation
+- Gemini-powered investigations with a deterministic fallback
 - Idempotent synchronisation and Celery background processing
 - React and TypeScript frontend with backend and frontend tests
+
+[![CI](https://github.com/SudipBera083/hcm-intelligence/actions/workflows/ci.yml/badge.svg)](https://github.com/SudipBera083/hcm-intelligence/actions/workflows/ci.yml)
+
+```mermaid
+flowchart LR
+    O[Oracle Fusion HCM<br/>mock connector] --> S[Idempotent sync]
+    H[Synthetic HRIS] --> S
+    S --> V[Data quality rules<br/>VAL-001 to VAL-018]
+    V --> R[Identity resolution and<br/>reconciliation]
+    R --> I[Evidence-backed<br/>AI investigation]
+    I --> X[Dashboards, CSV and PDF reports]
+```
+
+**Data quality score weighting**
+
+```mermaid
+pie showData
+    "Validity" : 30
+    "Completeness" : 25
+    "Consistency" : 25
+    "Uniqueness" : 20
+```
 
 `Python` `Django` `DRF` `Celery` `Redis` `React` `TypeScript`
 
@@ -47,6 +105,33 @@ Programmer Analyst at Cognizant · Kolkata, India
 - Pluggable music and video provider integrations with health monitoring
 - YouTube analytics integration
 - Human approval required for external publishing actions
+
+```mermaid
+flowchart LR
+    R[Trend research] --> L[Lyrics and<br/>rubric scoring]
+    L --> M[Music generation<br/>and audio checks]
+    M --> G{Human approval}
+    G --> V[Video assembly]
+    V --> C{Operator confirmation}
+    C --> P[Publishing<br/>simulated by default]
+```
+
+**Publishing safety sequence**
+
+```mermaid
+sequenceDiagram
+    actor Op as Operator
+    participant API as Django API
+    participant Q as Celery worker
+    participant Y as Upload provider
+    Op->>API: Prepare release
+    API-->>Op: PENDING_CONFIRMATION
+    Op->>API: Confirm explicitly
+    API->>Q: QUEUED job with idempotency key
+    Q->>Y: Chunked resumable upload
+    Y-->>Q: Offset and status
+    Q-->>API: Progress events
+```
 
 `Python` `Django` `DRF` `Celery` `Redis` `React` `TypeScript`
 
@@ -81,6 +166,13 @@ A Django application covering patient and doctor records, lab tests, results, in
 ## GitHub activity
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SudipBera083&theme=github_dark" width="100%" alt="GitHub profile activity">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=SudipBera083&theme=github-compact&hide_border=true&area=true" width="100%" alt="Contribution graph">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SudipBera083/SudipBera083/output/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/SudipBera083/SudipBera083/output/snake.svg" width="100%" alt="Snake animation over the contribution calendar">
+</picture>
 
 ---
 
