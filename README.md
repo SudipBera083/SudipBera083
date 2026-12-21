@@ -1,175 +1,137 @@
-<h1 align="center">Hey, I'm Sudip Bera 👋</h1>
+<div align="center">
 
-<h3 align="center">
-  Python AI Engineer · AI Systems Builder · Creative Technologist
-</h3>
+# Sudip Bera
 
-<p align="center">
-  Building intelligent systems that combine engineering, automation, and human creativity.
-</p>
+### Python AI Engineer · Backend Systems · Intelligent Automation
 
-<p align="center">
-  <a href="https://github.com/SudipBera083">
-    <img src="https://img.shields.io/github/followers/SudipBera083?label=Followers&style=for-the-badge&logo=github&color=181717"/>
-  </a>
-  <a href="https://github.com/SudipBera083?tab=repositories">
-    <img src="https://img.shields.io/badge/Public%20Projects-Explore-blue?style=for-the-badge&logo=github"/>
-  </a>
-</p>
+Building reliable software at the intersection of AI, enterprise systems, and creative technology.
+
+[![GitHub](https://img.shields.io/badge/GitHub-SudipBera083-181717?style=flat-square&logo=github)](https://github.com/SudipBera083)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/sudipbera083)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-176B87?style=flat-square&logo=firefox)](https://sudipbera083.github.io/protfolio/)
+
+</div>
 
 ---
 
-## 🧠 About Me
+## About
 
-I'm a software engineer at **Cognizant**, working in the Oracle SaaS Cloud ecosystem, with a strong interest in Python engineering, artificial intelligence, automation, and creative technology.
+I'm a Programmer Analyst at **Cognizant**, working in the Oracle SaaS Cloud ecosystem. Alongside my enterprise work, I build Python applications and AI-enabled systems, with an interest in backend architecture, API integrations, workflow orchestration, and practical applications of generative AI.
 
-I enjoy going beyond conventional application development — designing intelligent systems, integrating AI providers, orchestrating complex workflows, and turning experimental ideas into functional products.
+I enjoy taking ideas from architecture through implementation: designing APIs, integrating external services, building asynchronous workflows, validating outputs, and documenting operational boundaries.
 
-- 💼 Currently: Programmer Analyst at Cognizant.
-- 🧠 Focus: Python, AI Engineering, LLM Integration and Intelligent Automation.
-- 🏗️ Building: AI-powered production platforms and enterprise applications.
-- ☁️ Enterprise Expertise: Oracle Fusion HCM, ERP and Oracle Integration Cloud.
-- 🎨 Creative Interest: AI music, storytelling and digital experiences.
-- 🌱 Exploring: Agentic AI, scalable AI infrastructure and multimodal systems.
-
-**My philosophy:** Technology should be intelligent, useful, and human-centred.
+**Current engineering interests**
+- Python backend engineering with Django and REST APIs.
+- LLM integration, structured AI workflows, and agentic systems.
+- Enterprise data quality, reconciliation, and integration.
+- Asynchronous processing, reliability, and production automation.
+- Creative technology and AI-assisted media workflows.
 
 ---
 
-## 🚀 Featured Engineering Projects
+## Engineering Focus
 
-### 🎵 Midnight Echo AI Studio
-
-**An AI-powered creative production ecosystem.**
-
-A modular platform designed to orchestrate creative workflows, from content research and creative direction to AI-powered music production, media-provider integrations and YouTube analytics.
-
-**Core capabilities:**
-- AI-powered creative research and direction.
-- LLM-assisted lyric and content development.
-- Modular AI provider integrations.
-- Centralised production orchestration.
-- YouTube analytics and performance tracking.
-- Provider health monitoring and reliability engineering.
-
-**Technology:** Python · Django · DRF · Celery · Redis · React · TypeScript · AI APIs
-
-🔗 [Explore Repository](https://github.com/SudipBera083/Midnight-Echo-AI-Studio)
+| AI & Intelligent Systems | Backend & Enterprise Systems | Automation & Reliability |
+|---|---|---|
+| LLM/API integration | Python, Django, DRF | Celery, Redis |
+| Gemini workflows | REST API design | Background processing |
+| Structured AI outputs | Oracle Fusion HCM | Monitoring and validation |
+| Agent orchestration | SQL, PL/SQL | Testing and CI/CD |
+| Human-reviewed generation | Oracle Integration Cloud | Safe failure handling |
 
 ---
 
-### 🧬 HCM Intelligence
+## Selected Projects
 
-**AI-powered enterprise HCM investigation and intelligence platform.**
+### Midnight Echo AI Studio
+**AI-assisted creative production and human-controlled publishing platform**
 
-An enterprise-oriented application integrating Oracle Fusion HCM with structured AI investigation workflows.
+A modular platform for coordinating creative research, songwriting, music and video production workflows, release preparation, and YouTube operations.
 
-**Core capabilities:**
-- Oracle Fusion HCM REST API connector.
-- Gemini-powered structured investigation engine.
-- Idempotent enterprise synchronisation.
-- Asynchronous processing using Celery.
-- Analytics and security-oriented architecture.
-- React and TypeScript frontend.
+**Implemented capabilities**
+- Creative research and lyrics development with AI-assisted evaluation and revision history.
+- Music generation integration and technical audio validation.
+- Video storyboarding and assembly workflows using FFmpeg.
+- React-based creative workspace and release-management interfaces.
+- YouTube release preparation, metadata validation, and publishing controls.
+- Provider abstractions, asynchronous jobs, monitoring, and reconciliation.
+- Explicit human confirmation gates; real publishing remains disabled by default.
 
-**Technology:** Python · Django · DRF · React · TypeScript · Celery · Redis · Oracle Fusion HCM
+**Stack:** Python · Django · Django REST Framework · Celery · Redis · PostgreSQL · React · TypeScript · Docker · FFmpeg
 
-🔗 [Explore Repository](https://github.com/SudipBera083/hcm-intelligence)
-
----
-
-## ⚙️ Technical Arsenal
-
-### Languages
-<p>
-  <img src="https://skillicons.dev/icons?i=python,js,ts,html,css,sql"/>
-</p>
-
-### Backend & Architecture
-<p>
-  <img src="https://skillicons.dev/icons?i=django,fastapi,postgres,mysql,redis,docker"/>
-</p>
-
-### Frontend
-<p>
-  <img src="https://skillicons.dev/icons?i=react,vite,bootstrap"/>
-</p>
-
-### AI & Intelligent Systems
-
-- Large Language Model Integration
-- Gemini API and AI-powered workflows
-- Agentic workflow orchestration
-- Prompt Engineering
-- Structured AI Output Processing
-- Creative Production Automation
-- AI Provider Integration
-
-### Cloud & Engineering
-
-- Oracle Cloud Applications
-- Oracle Fusion HCM and ERP
-- Oracle Integration Cloud
-- Git and GitHub
-- GitHub Actions
-- REST API Integration
-- Automated Testing and CI/CD
+[Repository](https://github.com/SudipBera083/Midnight-Echo-AI-Studio)
 
 ---
 
-## 🏆 Professional Certifications
+### HCM Intelligence
+**Enterprise HR data quality, reconciliation, and integration intelligence**
+
+An intelligence and validation platform designed to sit alongside HR systems of record, identify data discrepancies, reconcile employee information, and provide evidence-backed investigations.
+
+**Implemented capabilities**
+- Multi-tenant authentication and organization-scoped access.
+- Configurable data-quality validation rules.
+- Identity resolution and cross-system reconciliation.
+- Evidence-based investigation with deterministic fallback behaviour and optional Gemini integration.
+- Synthetic HRIS and mock Oracle connector workflows.
+- CSV/PDF reporting and executive analytics.
+- Celery-based background processing with PostgreSQL and Redis.
+- Automated backend, frontend, and infrastructure validation.
+
+**Stack:** Python · Django · Django REST Framework · React · TypeScript · PostgreSQL · Redis · Celery · Gemini API
+
+[Repository](https://github.com/SudipBera083/hcm-intelligence)
+
+---
+
+## Technical Toolkit
+
+**Languages**  
+Python · SQL · PL/SQL · JavaScript · TypeScript · HTML · CSS
+
+**Backend & Data**  
+Django · Django REST Framework · REST APIs · Celery · Redis · PostgreSQL · MySQL · SQLite
+
+**Frontend**  
+React · TypeScript · Vite · Bootstrap
+
+**AI & Integration**  
+Gemini API · LLM integration · structured AI workflows · prompt engineering · Oracle Fusion HCM · Oracle ERP · Oracle Integration Cloud
+
+**Engineering & Delivery**  
+Git · GitHub · GitHub Actions · Docker · automated testing · API debugging · technical documentation
+
+---
+
+## Professional Credentials
 
 - Oracle Cloud Infrastructure 2025 Certified Generative AI Professional
 - Oracle Global Human Resources Cloud 2024 Certified Implementation Professional
-- Oracle Fusion AI Agent Studio Foundations Associate
+- Oracle Fusion AI Agent Studio Foundations Associate — Release 1
 
 ---
 
-## 📊 GitHub Analytics
+## GitHub Activity
 
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=SudipBera083&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
-  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=SudipBera083&theme=tokyonight&hide_border=true"/>
-</p>
+<div align="center">
 
-<p align="center">
-  <img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SudipBera083&layout=compact&theme=tokyonight&hide_border=true"/>
-</p>
+<img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SudipBera083&theme=github_dark" alt="GitHub profile contribution summary" />
 
-<p align="center">
-  <img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SudipBera083&theme=tokyonight"/>
-</p>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=SudipBera083&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub statistics" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SudipBera083&layout=compact&theme=github_dark&hide_border=true" alt="Most used languages" />
+
+</div>
 
 ---
 
-## 🌌 Beyond Engineering
+## Beyond Engineering
 
-I believe creativity and engineering complement each other.
-
-Outside conventional software development, I explore:
-
-- 🎼 Original music and AI-assisted music production.
-- 📖 Creative writing and storytelling.
-- 🎨 Interactive digital experiences.
-- 🤖 Experimental AI applications.
-- 🌍 Building products that solve meaningful problems.
+I enjoy exploring the space where technology meets creativity: original music, storytelling, AI-assisted production, and digital experiences. These interests continually influence how I think about building software that is useful, expressive, and human-centred.
 
 ---
 
-## 🤝 Let's Connect
+<div align="center">
 
-<p align="center">
-  <a href="https://linkedin.com/in/sudipbera083">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
-  </a>
-  <a href="https://sudipbera083.github.io/protfolio/">
-    <img src="https://img.shields.io/badge/Portfolio-Explore-8A2BE2?style=for-the-badge&logo=firefox"/>
-  </a>
-  <a href="mailto:sudipbera083@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail"/>
-  </a>
-</p>
+**Interested in building thoughtful software, intelligent systems, and dependable products.**
 
-<p align="center">
-  <i>"Turning ambitious ideas into intelligent systems — one commit at a time."</i>
-</p>
+</div>
