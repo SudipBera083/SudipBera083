@@ -167,7 +167,7 @@ A Django application covering patient and doctor records, lab tests, results, in
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SudipBera083&theme=github_dark" width="100%" alt="GitHub profile activity">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=SudipBera083&theme=github-compact&hide_border=true&area=true" width="100%" alt="Contribution graph">
+
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SudipBera083/SudipBera083/output/snake-dark.svg">
